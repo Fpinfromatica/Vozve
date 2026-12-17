@@ -1,0 +1,1 @@
+Aquí lo tienes de nuevo, cópialo entero. Empieza con name: Build VozVe APK, luego on con push a la rama main y workflow_dispatch, permissions de solo lectura, y el trabajo build en ubuntu-latest con node 22 y Java 17. Instala el SDK de Android 36, hace npm ci, npx expo prebuild, compila con gradlew assembleRelease y sube el APK como artefacto llamado vozve-apk por treinta días.
